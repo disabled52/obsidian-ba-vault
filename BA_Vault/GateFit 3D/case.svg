@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 365">
+<defs>
+<pattern id="a" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 4L4 0" stroke="#252520" stroke-width="1"/></pattern>
+<pattern id="b" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#b53a20"/></pattern>
+<g id="wheel" stroke="#21211e" stroke-width="3"><rect x="-7" y="-13" width="14" height="17"/><circle r="10"/><circle r="5" fill="#faf6eb"/></g>
+<g id="rib" stroke="#252520" stroke-width="2" fill="url(#a)"><rect width="12" height="147" rx="6"/><path d="M3 8V137" stroke="#f8f5eb" stroke-width="4"/></g>
+</defs>
+<circle cx="200" cy="180" r="151" fill="url(#b)"/>
+<ellipse cx="198" cy="331" rx="139" ry="15" fill="url(#a)"/>
+<g transform="translate(114 95) skewY(9)" stroke="#21211e" stroke-width="3" fill="#f8f5eb" stroke-linejoin="round">
+<use href="#wheel" x="19" y="214"/><use href="#wheel" x="142" y="214"/><use href="#wheel" x="198" y="177"/>
+<path d="M65 1V-72Q65-81 74-81H135Q142-81 142-72V-8H132V-70H75V0Z"/>
+<rect x="61" y="-85" width="86" height="14" rx="6" fill="#222"/>
+<path d="M8 0L50-31Q57-36 71-36H193Q213-36 213-15V148Q213 161 204 168L154 204Z"/>
+<path d="M156 6L208-25Q213-22 213-12V148Q213 161 204 168L154 204Z" fill="url(#a)"/>
+<path d="M29-13H162Q190-13 190 6V178" fill="none" stroke-width="5"/>
+<rect width="166" height="206" rx="22"/><rect x="5" y="5" width="156" height="196" rx="19" fill="none" stroke-width="1"/>
+<path d="M65-10V-18H123V-10" fill="none" stroke-width="7"/>
+<use href="#rib" x="22" y="31"/><use href="#rib" x="49" y="31"/><use href="#rib" x="76" y="31"/><use href="#rib" x="103" y="31"/><use href="#rib" x="130" y="31"/>
+<path d="M-21 0V206M-28 0H-14M-28 206H-14" stroke-width="1.5"/>
+<text transform="translate(-29 128) rotate(-90)" stroke="none" fill="#222" font-family="monospace" font-size="14">40 см</text>
+<g transform="translate(97 49) rotate(-20)"><rect width="86" height="41" fill="#b3361c" stroke="#faf6eb"/><text x="9" y="28" fill="white" stroke="none" font-family="serif" font-size="23" font-weight="bold">24 л</text></g>
+</g></svg>
