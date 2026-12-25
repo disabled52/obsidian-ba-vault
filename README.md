@@ -1,12 +1,12 @@
 # BA Vault · Карта связей
 
-[Веб-карта](https://project-map.awarecliff64.chatgpt.site/) · [Скачать шаблон](BA_Vault.zip)
+[Веб-карта](https://project-map.awarecliff64.chatgpt.site/) · [Скачать для Windows](https://raw.githubusercontent.com/disabled52/obsidian-ba-vault/main/BA_Vault_Windows_Full.zip) · [Скачать для macOS](https://raw.githubusercontent.com/disabled52/obsidian-ba-vault/main/BA_Vault_Mac_Full.zip)
 
 17 связанных заметок в Obsidian. В семи папках собраны проекты и исследовательские идеи. У каждой идеи указан текущий этап.
 
 ## Как открыть
 
-Распакуйте архив и в Obsidian выберите **Open folder as vault → BA_Vault**. Откройте заметку «Карта связей». Сторонние плагины не требуются.
+Обе расширенные версии содержат одинаковые заметки и настройки. Распакуйте архив и в Obsidian выберите **Open folder as vault**. Для Windows откройте папку `Evgenii`, для macOS — `BA_Vault`. Откройте заметку «Карта связей». Сторонние плагины не требуются.
 
 ## Маршрут по базе
 
